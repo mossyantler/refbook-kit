@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+<title>refbook-kit preview</title>
+<link rel="stylesheet" href="core.css">
+<link rel="stylesheet" href="theme.example.css">
+<link rel="stylesheet" href="katex/katex.min.css">
+<style>:root{--accent:var(--track1);--accent-soft:var(--track1-soft)}</style>
+</head>
+<body>
+<div class="layout">
+  <aside class="sidebar">
+    <a class="brand" href="#">토목공학<small>참고서</small></a>
+    <span class="track-badge">Ch03</span>
+    <input class="toc-search" type="search" placeholder="목차 검색…">
+    <nav><ul class="toc">
+      <li><a href="#sec1" class="active"><span class="step-num">1</span>지지력 이론</a></li>
+      <li><a href="#sec2"><span class="step-num">2</span>침하 산정</a></li>
+      <li><a href="#summary"><span class="step-num">3</span>핵심 요약</a></li>
+    </ul></nav>
+    <a class="home-link" href="#">← 전체 목차</a>
+  </aside>
+  <main class="content"><div class="content-inner">
+    <header class="page-header">
+      <div class="eyebrow">Ch03 · 기초공학</div>
+      <h1>얕은 기초의 극한 지지력과 침하 거동</h1>
+      <p class="lead">Terzaghi 지지력 공식의 세 항을 분해하고, 점성토·사질토에서의 적용 한계를 다룬다.</p>
+    </header>
+    <section class="doc" id="sec1">
+      <h2><span class="num">1</span> 지지력 이론</h2>
+      <p class="section-sub">극한 지지력의 구성 요소.</p>
+      <p>기초 폭 $B$, 근입 깊이 $D_f$ 에 대해 극한 지지력은 점착·상재·자중 항의 합으로 나타난다. 각 항은 지반 정수와 무차원 지지력 계수의 곱이다.</p>
+      <div class="formula">$$ q_{ult} = c\,N_c + q\,N_q + \tfrac12 \gamma B N_\gamma $$</div>
+      <div class="summary"><strong>핵심</strong><ul><li>점착 항은 $N_c$ 에 비례</li><li>자중 항은 폭 $B$ 에 선형 비례</li></ul></div>
+      <div class="callout"><strong>주의</strong> 지하수위가 기초면 위에 있으면 유효단위중량을 사용한다.</div>
+      <div class="callout tip"><strong>팁</strong> 사질토($c=0$)에서는 점착 항이 소거된다.</div>
+      <table class="data">
+        <thead><tr><th>지반정수</th><th>값</th><th>단위</th></tr></thead>
+        <tbody>
+          <tr><td class="label">단위중량 $\gamma$</td><td>17.0</td><td>kN/m³</td></tr>
+          <tr><td class="label">내부마찰각 $\phi$</td><td>28.0</td><td>°</td></tr>
+          <tr><td class="label">점착력 $c$</td><td>12.5</td><td>kPa</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="doc" id="sec2">
+      <h2><span class="num">2</span> 침하 산정</h2>
+      <p>탄성 침하와 압밀 침하를 구분한다. $e\text{–}\log p$ 곡선의 기울기가 압축지수를 준다.</p>
+    </section>
+    <section class="doc" id="summary">
+      <h2><span class="num">3</span> 핵심 요약</h2>
+      <div class="summary"><strong>요약</strong><ul><li>지지력 = 세 항의 합</li><li>침하 = 탄성 + 압밀</li></ul></div>
+    </section>
+    <nav class="page-nav">
+      <a href="#"><small>이전</small><b>← 2장 흙의 분류</b></a>
+      <a class="next" href="#"><small>다음</small><b>4장 옹벽 설계 →</b></a>
+    </nav>
+  </div></main>
+</div>
+<script defer src="katex/katex.min.js"></script>
+<script defer src="katex/auto-render.min.js"></script>
+<script defer src="app.js"></script>
+</body>
+</html>

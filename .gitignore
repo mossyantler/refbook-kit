@@ -1,0 +1,10 @@
+# OMC / tooling state
+.omc/
+.omx/
+.claude/
+
+# OS
+.DS_Store
+
+# local theme overrides (theme.example.css is the tracked template)
+theme.css

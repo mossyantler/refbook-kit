@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{SUBJECT}} 참고서</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css">
+<!-- index.html 은 site/ 루트라 경로 한 단계 얕음 (assets/...) -->
+<link rel="stylesheet" href="assets/kit/core.css">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>{{SUBJECT}} 참고서</h1>
+      <p>한 줄 소개.</p>
+      <div class="meta">{{META}}</div>
+    </div>
+  </header>
+
+  <div class="landing">
+    <div class="tracks">
+
+      <section class="track-card concept">
+        <span class="tag">트랙 1</span>
+        <h2>개념</h2>
+        <p class="desc">설명.</p>
+        <ul class="chapter-list">
+          <li><a class="ready" href="concept/ch01.html"><span class="ch">Ch01</span><span class="title">제목</span></a></li>
+          <li><a class="soon"><span class="ch">Ch02</span><span class="title">준비 중 항목</span></a></li>
+        </ul>
+      </section>
+
+      <section class="track-card software">
+        <span class="tag">트랙 2</span>
+        <h2>예제 · 실습</h2>
+        <p class="desc">설명.</p>
+        <ul class="chapter-list">
+          <li><a class="ready" href="example/e01.html"><span class="ch">E01</span><span class="title">제목</span></a></li>
+        </ul>
+      </section>
+
+      <section class="track-card excel">
+        <span class="tag">트랙 3</span>
+        <h2>비교</h2>
+        <p class="desc">설명.</p>
+        <ul class="chapter-list">
+          <li><a class="ready" href="compare.html"><span class="ch">C</span><span class="title">2단 비교</span></a></li>
+        </ul>
+      </section>
+
+    </div>
+
+    <!-- (선택) 학습 순서 타임라인 -->
+    <div class="flow">
+      <div class="flow-head">
+        <span class="flow-kicker">학습 순서</span>
+        <h2>흐름 제목</h2>
+        <p>설명.</p>
+      </div>
+      <ol class="flow-track">
+        <li class="stage">
+          <div class="stage-node"><span>1</span></div>
+          <div class="stage-card">
+            <p class="stage-title">단계 1</p>
+            <div class="stage-links">
+              <a class="lnk concept" href="#"><span class="lnk-ch">Ch01</span>항목</a>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </div>
+
+</body>
+</html>

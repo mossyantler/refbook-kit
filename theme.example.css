@@ -1,0 +1,38 @@
+/* =========================================================
+   refbook-kit — theme.example.css  (과목별 테마 템플릿)
+   복사해서 각 과목 site/assets/theme.css 로 두고 값만 수정.
+   load 순서:  core.css → theme.css  (이 파일이 뒤에 와서 override)
+
+   바꾸는 건 색뿐. 트랙 슬롯 3개에 과목 의미 부여:
+     track1 = 1순위 분류 (예: 개념)
+     track2 = 2순위 분류 (예: 예제/실습)  ← 기본 accent
+     track3 = 3순위 분류 (예: 비교/심화)
+   클래스명(.concept/.software/.excel)은 core 고정, 색만 슬롯으로 구동.
+   ========================================================= */
+
+:root {
+  /* ---- 트랙 팔레트 (OKLCH: L C H) ----
+     색만 바꾸면 됨. 진한색(solid)만 정하면 연한색(soft)·다크모드는 core 가
+     자동 계산하지만, 라이트 톤 미세조정 원하면 -soft 도 직접 지정 가능.
+     solid 는 L 0.50~0.58 권장 → 흰 글씨 대비 충분, 트랙끼리 채도감 균일.
+     같은 H 유지하며 C(채도)만 키우면 또렷, L 낮추면 진해짐. */
+  --track1:      oklch(0.50 0.12 256);   --track1-soft: oklch(0.955 0.022 252);
+  --track2:      oklch(0.57 0.085 192);  --track2-soft: oklch(0.962 0.022 188);
+  --track3:      oklch(0.52 0.10 158);   --track3-soft: oklch(0.955 0.022 160);
+
+  /* ---- 기본 강조색 (보통 track2) ---- */
+  --accent:      var(--track2);   --accent-soft: var(--track2-soft);
+
+  /* ---- 랜딩 hero 그라디언트 ---- */
+  --hero-from:   var(--track2);
+  --hero-to:     var(--track1);
+
+  /* ---- (선택) 2단 비교 패널 색 ---- */
+  --pane-mine:   oklch(0.52 0.09 85);
+  --pane-ref:    oklch(0.50 0.09 168);
+
+  /* ---- (선택) 의미색 override ----
+  --warn: oklch(0.55 0.17 38);  --warn-soft: oklch(0.962 0.022 55);  --ok: oklch(0.56 0.13 150);
+  --bg: oklch(0.974 0.004 230); --ink: oklch(0.27 0.028 248);
+  */
+}
